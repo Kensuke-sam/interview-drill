@@ -1,0 +1,481 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0757E63616C3C0FDC6F52AA4 /* PlaybackManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51EBF1D05D6EED48AF3FFCAC /* PlaybackManager.swift */; };
+		19170DDF5F3AD5212C7AD057 /* PracticeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 576EF2F0C9734F37C7A51893 /* PracticeViewModel.swift */; };
+		1F949EEACDAD2303FD347F85 /* HistoryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B3EC634F00ACA0DE2B2EC6 /* HistoryDetailView.swift */; };
+		25FEA3EB338E9A2AF2B85213 /* PracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65ABC2A413EF42DE176AB5A5 /* PracticeView.swift */; };
+		3FF8EC7A52EEBB54525F8551 /* QuestionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABBF235AC278C6233D45F0DE /* QuestionListView.swift */; };
+		411934535759212748D363CD /* InterviewQuestion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50C80C8D9986A154FB7111A9 /* InterviewQuestion.swift */; };
+		4F27F46E361BEBBACA9869D3 /* RecordingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C42A943EEA5B543AF8969EF /* RecordingManager.swift */; };
+		55818C750B13F7F964BE9812 /* ReflectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4903FD47A2B53F447F0B7BC /* ReflectionView.swift */; };
+		98B38B3349A82DB0517C44DB /* PracticeSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B8C7D18911FFC1014CD8EEA /* PracticeSession.swift */; };
+		B440EE75B2BE634A13AFB7D1 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA2F13DA781058BA70D5A1D2 /* HomeView.swift */; };
+		C8829B2B14F7C2DBD75BDD85 /* InterviewDrillApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B635E0938BDD73AEC0B6FD9 /* InterviewDrillApp.swift */; };
+		C8D58ABBD81350CA40A1B754 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 07EFA3920E16790623165133 /* Assets.xcassets */; };
+		EEC828EC9FAA00CFFA8795E7 /* InterviewDrillUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3130F936F5A995C610371342 /* InterviewDrillUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		05DC2EE0705FD9338182E55C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 14AB1529EE5DF3AE972634E0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C2C09D30E832132636235B79;
+			remoteInfo = InterviewDrill;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		07EFA3920E16790623165133 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0B635E0938BDD73AEC0B6FD9 /* InterviewDrillApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterviewDrillApp.swift; sourceTree = "<group>"; };
+		0C42A943EEA5B543AF8969EF /* RecordingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingManager.swift; sourceTree = "<group>"; };
+		3130F936F5A995C610371342 /* InterviewDrillUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterviewDrillUITests.swift; sourceTree = "<group>"; };
+		444D520545C3E0F7DCD03476 /* InterviewDrill.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = InterviewDrill.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		50C80C8D9986A154FB7111A9 /* InterviewQuestion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterviewQuestion.swift; sourceTree = "<group>"; };
+		51EBF1D05D6EED48AF3FFCAC /* PlaybackManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackManager.swift; sourceTree = "<group>"; };
+		576EF2F0C9734F37C7A51893 /* PracticeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeViewModel.swift; sourceTree = "<group>"; };
+		5B8C7D18911FFC1014CD8EEA /* PracticeSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeSession.swift; sourceTree = "<group>"; };
+		65ABC2A413EF42DE176AB5A5 /* PracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeView.swift; sourceTree = "<group>"; };
+		A1B3EC634F00ACA0DE2B2EC6 /* HistoryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryDetailView.swift; sourceTree = "<group>"; };
+		A4903FD47A2B53F447F0B7BC /* ReflectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReflectionView.swift; sourceTree = "<group>"; };
+		ABBF235AC278C6233D45F0DE /* QuestionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionListView.swift; sourceTree = "<group>"; };
+		BBF538367465C89C0987EDA6 /* InterviewDrillUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = InterviewDrillUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA2F13DA781058BA70D5A1D2 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		011E4780908E4DD8BD07525C /* InterviewDrillUITests */ = {
+			isa = PBXGroup;
+			children = (
+				3130F936F5A995C610371342 /* InterviewDrillUITests.swift */,
+			);
+			path = InterviewDrillUITests;
+			sourceTree = "<group>";
+		};
+		0EDC70569932312074324BD0 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A1B3EC634F00ACA0DE2B2EC6 /* HistoryDetailView.swift */,
+				FA2F13DA781058BA70D5A1D2 /* HomeView.swift */,
+				65ABC2A413EF42DE176AB5A5 /* PracticeView.swift */,
+				ABBF235AC278C6233D45F0DE /* QuestionListView.swift */,
+				A4903FD47A2B53F447F0B7BC /* ReflectionView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		13359B38261FCA0354840355 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				51EBF1D05D6EED48AF3FFCAC /* PlaybackManager.swift */,
+				0C42A943EEA5B543AF8969EF /* RecordingManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		3BF3127C6E33CA82002EB752 /* InterviewDrill */ = {
+			isa = PBXGroup;
+			children = (
+				07EFA3920E16790623165133 /* Assets.xcassets */,
+				0B635E0938BDD73AEC0B6FD9 /* InterviewDrillApp.swift */,
+				BEC7FE5C348905EFF4DAA511 /* Models */,
+				13359B38261FCA0354840355 /* Services */,
+				5C587D7EDA8DA027E04CEBD7 /* ViewModels */,
+				0EDC70569932312074324BD0 /* Views */,
+			);
+			path = InterviewDrill;
+			sourceTree = "<group>";
+		};
+		5C587D7EDA8DA027E04CEBD7 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				576EF2F0C9734F37C7A51893 /* PracticeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		7C18D88BF639DF83CF7E3036 = {
+			isa = PBXGroup;
+			children = (
+				3BF3127C6E33CA82002EB752 /* InterviewDrill */,
+				011E4780908E4DD8BD07525C /* InterviewDrillUITests */,
+				9703C0C35A2C11767CE7CD13 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9703C0C35A2C11767CE7CD13 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				444D520545C3E0F7DCD03476 /* InterviewDrill.app */,
+				BBF538367465C89C0987EDA6 /* InterviewDrillUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BEC7FE5C348905EFF4DAA511 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				50C80C8D9986A154FB7111A9 /* InterviewQuestion.swift */,
+				5B8C7D18911FFC1014CD8EEA /* PracticeSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0BDCAA10707F94269E3DBB7C /* InterviewDrillUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A30FFF9A3320248612EFAC4 /* Build configuration list for PBXNativeTarget "InterviewDrillUITests" */;
+			buildPhases = (
+				31DE9EB1D1E5BCA419F99F13 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9273FB1C7ACAC2B8BBEF8429 /* PBXTargetDependency */,
+			);
+			name = InterviewDrillUITests;
+			packageProductDependencies = (
+			);
+			productName = InterviewDrillUITests;
+			productReference = BBF538367465C89C0987EDA6 /* InterviewDrillUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		C2C09D30E832132636235B79 /* InterviewDrill */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 88C6772A7720E0115502A770 /* Build configuration list for PBXNativeTarget "InterviewDrill" */;
+			buildPhases = (
+				A94A2FB0B4C3DC51BF4E98FB /* Sources */,
+				8758EF128358A329C5325311 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = InterviewDrill;
+			packageProductDependencies = (
+			);
+			productName = InterviewDrill;
+			productReference = 444D520545C3E0F7DCD03476 /* InterviewDrill.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		14AB1529EE5DF3AE972634E0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0BDCAA10707F94269E3DBB7C = {
+						TestTargetID = C2C09D30E832132636235B79;
+					};
+				};
+			};
+			buildConfigurationList = 4309E0D76155849672B520C9 /* Build configuration list for PBXProject "InterviewDrill" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7C18D88BF639DF83CF7E3036;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C2C09D30E832132636235B79 /* InterviewDrill */,
+				0BDCAA10707F94269E3DBB7C /* InterviewDrillUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8758EF128358A329C5325311 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C8D58ABBD81350CA40A1B754 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		31DE9EB1D1E5BCA419F99F13 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EEC828EC9FAA00CFFA8795E7 /* InterviewDrillUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A94A2FB0B4C3DC51BF4E98FB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F949EEACDAD2303FD347F85 /* HistoryDetailView.swift in Sources */,
+				B440EE75B2BE634A13AFB7D1 /* HomeView.swift in Sources */,
+				C8829B2B14F7C2DBD75BDD85 /* InterviewDrillApp.swift in Sources */,
+				411934535759212748D363CD /* InterviewQuestion.swift in Sources */,
+				0757E63616C3C0FDC6F52AA4 /* PlaybackManager.swift in Sources */,
+				98B38B3349A82DB0517C44DB /* PracticeSession.swift in Sources */,
+				25FEA3EB338E9A2AF2B85213 /* PracticeView.swift in Sources */,
+				19170DDF5F3AD5212C7AD057 /* PracticeViewModel.swift in Sources */,
+				3FF8EC7A52EEBB54525F8551 /* QuestionListView.swift in Sources */,
+				4F27F46E361BEBBACA9869D3 /* RecordingManager.swift in Sources */,
+				55818C750B13F7F964BE9812 /* ReflectionView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9273FB1C7ACAC2B8BBEF8429 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C2C09D30E832132636235B79 /* InterviewDrill */;
+			targetProxy = 05DC2EE0705FD9338182E55C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0BD9D50DD63E47859B164AED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		14C9014B21D6B48F9A4D91FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "面接練習の回答を録音するためにマイクを使用します。";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.InterviewDrill;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		38DC3066004C204DCD727395 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "面接練習の回答を録音するためにマイクを使用します。";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.InterviewDrill;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A71F4C55C01BF397A12F996F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.InterviewDrillUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = InterviewDrill;
+			};
+			name = Release;
+		};
+		B5D0188580E8B5649DE7E85A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FE0E037F337A2CFE4071E76A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.InterviewDrillUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = InterviewDrill;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A30FFF9A3320248612EFAC4 /* Build configuration list for PBXNativeTarget "InterviewDrillUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE0E037F337A2CFE4071E76A /* Debug */,
+				A71F4C55C01BF397A12F996F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4309E0D76155849672B520C9 /* Build configuration list for PBXProject "InterviewDrill" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B5D0188580E8B5649DE7E85A /* Debug */,
+				0BD9D50DD63E47859B164AED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		88C6772A7720E0115502A770 /* Build configuration list for PBXNativeTarget "InterviewDrill" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				14C9014B21D6B48F9A4D91FB /* Debug */,
+				38DC3066004C204DCD727395 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 14AB1529EE5DF3AE972634E0 /* Project object */;
+}
